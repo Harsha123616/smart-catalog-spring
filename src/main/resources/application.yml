@@ -1,0 +1,20 @@
+server:
+  port: 9991
+
+spring:
+  application:
+    name: microSB-6
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3307/name
+    username: root
+    password: 12345
+
+  jpa:
+    generate-ddl: true
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+
+
